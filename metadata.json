@@ -1,0 +1,8 @@
+{
+  "name": "Math Coloring Sheet Maker",
+  "description": "Customize scenes, math operations, difficulty & print themes",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
